@@ -1,458 +1,224 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Arpit B Parekh — AI-Focused Senior iOS Engineer</title>
-<meta name="description" content="Arpit B Parekh — AI-Focused Senior iOS Engineer & Technical Team Lead. 10+ years, 15+ shipped apps across health, wearable, BLE and video-calling. On-device AI, SwiftUI, Core Bluetooth, KMP.">
-<meta property="og:title" content="Arpit B Parekh — AI-Focused Senior iOS Engineer">
-<meta property="og:description" content="10+ years · 15+ shipped production apps · on-device AI · SwiftUI · BLE · KMP">
+<title>Arpit Parekh | Senior iOS Developer: BLE, Offline-First and On-Device AI</title>
+<meta name="description" content="Senior iOS developer with 10+ years of experience. Health and wearable apps, offline-first data, BLE, and on-device AI with Apple Foundation Models. Based in Gandhinagar, India.">
+<meta property="og:title" content="Arpit Parekh | Senior iOS Developer">
+<meta property="og:description" content="Health, wearable and offline-first iOS apps, now building on-device AI.">
 <meta property="og:type" content="website">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Arpit B Parekh","jobTitle":"Senior iOS Developer","email":"mailto:arpit_goal@yahoo.co.in","url":"https://github.com/Arpit723","sameAs":["https://github.com/Arpit723","https://linkedin.com/in/arpitbparekh"],"address":{"@type":"PostalAddress","addressLocality":"Gandhinagar","addressRegion":"Gujarat","addressCountry":"IN"},"knowsAbout":["Swift","SwiftUI","Core Bluetooth","Core Data","Kotlin Multiplatform","Apple Foundation Models"]}
+</script>
 <style>
 :root{
-  --bg:#0a0e14; --panel:#0d1117; --panel2:#10161f; --line:rgba(240,246,252,.09);
-  --text:#e6edf3; --muted:#8b949e; --dim:#6e7681;
-  --blue:#2997ff; --violet:#a371f7; --green:#3fb950; --amber:#d29922;
-  --grad:linear-gradient(92deg,#2997ff 0%,#7aa2ff 45%,#a371f7 100%);
-  --mono:ui-monospace,SFMono-Regular,"JetBrains Mono","Cascadia Code",Menlo,Consolas,monospace;
-  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --paper:#fff7f7; --grid:#f4d9da; --ink:#1b1f2a; --muted:#5b6475; --line:#e3e6ee;
+  --trace:#d3313b; --link:#1f5fbf; --tint:#f3f5f9; --card:#ffffff;
 }
-*{box-sizing:border-box;margin:0;padding:0}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#171a22; --grid:#262b36; --ink:#eef0f5; --muted:#a3abbb; --line:#2c3240;
+        --trace:#ff6b73; --link:#8db4ff; --tint:#12151c; --card:#1c202a;}
+}
+*{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.6;overflow-x:hidden}
-/* aurora glows */
-body::before,body::after{content:"";position:fixed;z-index:-1;filter:blur(90px);opacity:.16;pointer-events:none}
-body::before{width:52vw;height:52vw;top:-18vw;right:-14vw;background:radial-gradient(circle,#2997ff,transparent 65%)}
-body::after{width:46vw;height:46vw;bottom:-16vw;left:-12vw;background:radial-gradient(circle,#a371f7,transparent 65%)}
-a{color:var(--blue);text-decoration:none}
-img,svg{max-width:100%}
-.wrap{max-width:1080px;margin:0 auto;padding-inline:clamp(16px,4vw,32px)}
-/* ── nav ── */
-nav{position:sticky;top:0;z-index:50;background:rgba(10,14,20,.72);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.nav-in{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:12px}
-.logo{font-family:var(--mono);font-weight:700;font-size:1rem;color:var(--text);letter-spacing:.02em}
-.logo b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.nav-links{display:flex;gap:clamp(10px,2.5vw,26px);font-size:.92rem}
-.nav-links a{color:var(--muted)}
-.nav-links a:hover{color:var(--text)}
-.pill{display:inline-flex;align-items:center;gap:7px;font-family:var(--mono);font-size:.72rem;color:var(--green);border:1px solid rgba(63,185,80,.35);background:rgba(63,185,80,.08);border-radius:999px;padding:5px 12px;white-space:nowrap}
-.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(63,185,80,.6);animation:pulse 2s infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(63,185,80,.55)}70%{box-shadow:0 0 0 7px rgba(63,185,80,0)}100%{box-shadow:0 0 0 0 rgba(63,185,80,0)}}
-/* ── hero ── */
-.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,48px);align-items:center;padding-block:clamp(44px,8vw,88px) clamp(28px,5vw,56px)}
-.kicker{font-family:var(--mono);font-size:.8rem;color:var(--dim);letter-spacing:.06em;margin-bottom:14px}
-h1{font-size:clamp(2.1rem,6vw,3.5rem);line-height:1.12;letter-spacing:-.02em;font-weight:800}
-h1 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.tagline{margin-top:14px;font-size:clamp(1rem,2.4vw,1.15rem);color:var(--muted);max-width:34em}
-.tagline strong{color:var(--text);font-weight:600}
-.meta-row{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;font-family:var(--mono);font-size:.78rem;color:var(--dim)}
-.meta-row span{display:inline-flex;align-items:center;gap:6px}
-.meta-row svg{width:14px;height:14px;stroke:var(--dim)}
-.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-.btn{display:inline-flex;align-items:center;gap:8px;border-radius:10px;padding:11px 18px;font-size:.92rem;font-weight:600;border:1px solid var(--line);color:var(--text);background:var(--panel2);transition:transform .15s ease,border-color .15s ease}
-.btn svg{width:16px;height:16px}
-.btn:hover{transform:translateY(-2px);border-color:rgba(41,151,255,.5)}
-.btn.primary{background:var(--grad);border:none;color:#fff}
-.btn.primary:hover{opacity:.92}
-/* terminal */
-.term{background:rgba(13,17,23,.9);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.45)}
-.term-bar{display:flex;gap:7px;padding:12px 14px;background:var(--panel2);border-bottom:1px solid var(--line)}
-.term-bar i{width:11px;height:11px;border-radius:50%;display:block}
-.term-bar i:nth-child(1){background:#ff5f57}.term-bar i:nth-child(2){background:#febc2e}.term-bar i:nth-child(3){background:#28c840}
-.term-body{font-family:var(--mono);font-size:clamp(.72rem,1.6vw,.85rem);padding:18px 18px 20px;line-height:1.75;min-height:196px}
-.term-body .ln{white-space:pre-wrap;word-break:break-word}
-.t-cmd{color:var(--green)}.t-out{color:var(--muted)}.t-hi{color:var(--blue)}.t-vi{color:var(--violet)}
-.cursor{display:inline-block;width:8px;height:1.05em;background:var(--blue);vertical-align:text-bottom;animation:blink 1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
-/* ── sections ── */
-section{padding-block:clamp(36px,6vw,64px)}
-.sec-label{font-family:var(--mono);font-size:.8rem;color:var(--dim);letter-spacing:.05em;margin-bottom:10px}
-.sec-label em{font-style:normal;color:var(--violet)}
-h2{font-size:clamp(1.5rem,3.6vw,2.1rem);letter-spacing:-.01em;font-weight:800;margin-bottom:8px}
-.sec-sub{color:var(--muted);font-size:.98rem;max-width:44em;margin-bottom:clamp(20px,3vw,32px)}
-/* stats bento */
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 18px;transition:border-color .15s ease}
-.stat:hover{border-color:rgba(41,151,255,.45)}
-.stat b{display:block;font-size:clamp(1.7rem,4vw,2.2rem);font-weight:800;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;font-family:var(--mono)}
-.stat span{font-size:.85rem;color:var(--muted)}
-/* cards */
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-@media(max-width:900px){.hero{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,3vw,28px);transition:transform .18s ease,border-color .18s ease}
-.card:hover{transform:translateY(-3px);border-color:rgba(163,113,247,.45)}
-.card-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
-.mono-tag{font-family:var(--mono);font-size:.72rem;color:var(--dim)}
-.badge{font-family:var(--mono);font-size:.68rem;padding:4px 10px;border-radius:999px;white-space:nowrap}
-.badge.b-blue{color:var(--blue);background:rgba(41,151,255,.1);border:1px solid rgba(41,151,255,.3)}
-.badge.b-violet{color:var(--violet);background:rgba(163,113,247,.1);border:1px solid rgba(163,113,247,.3)}
-.badge.b-green{color:var(--green);background:rgba(63,185,80,.1);border:1px solid rgba(63,185,80,.3)}
-h3{font-size:clamp(1.15rem,2.6vw,1.35rem);font-weight:700;letter-spacing:-.01em;margin-bottom:6px}
-.card p{color:var(--muted);font-size:.94rem}
-.card ul{list-style:none;margin-top:12px;display:grid;gap:9px}
-.card ul li{position:relative;padding-left:18px;color:var(--muted);font-size:.92rem}
-.card ul li::before{content:"▸";position:absolute;left:0;color:var(--blue);font-size:.8rem;top:1px}
-.card ul li strong{color:var(--text);font-weight:600}
-.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
-.chip{font-family:var(--mono);font-size:.72rem;color:var(--muted);border:1px solid var(--line);background:var(--panel2);border-radius:999px;padding:4px 11px}
-.card-actions{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap}
-.mini-btn{display:inline-flex;align-items:center;gap:7px;font-family:var(--mono);font-size:.78rem;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px 13px;background:var(--panel2);transition:border-color .15s ease;word-break:break-all}
-.mini-btn svg{width:14px;height:14px}
-.mini-btn:hover{border-color:rgba(41,151,255,.5)}
-/* skills */
-.skill-group{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
-.skill-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
-@media(max-width:640px){.skill-grid{grid-template-columns:1fr}}
-.skill-group h4{font-family:var(--mono);font-size:.76rem;color:var(--violet);letter-spacing:.05em;margin-bottom:10px}
-/* timeline */
-.timeline{position:relative;margin-left:6px;padding-left:clamp(20px,4vw,34px);border-left:2px solid transparent;border-image:linear-gradient(180deg,#2997ff,#a371f7) 1}
-.tl-item{position:relative;padding-bottom:clamp(22px,3.5vw,34px)}
-.tl-item:last-child{padding-bottom:0}
-.tl-item::before{content:"";position:absolute;left:calc(-1 * clamp(20px,4vw,34px) - 7px);top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2.5px solid var(--blue)}
-.tl-item:nth-child(even)::before{border-color:var(--violet)}
-.tl-head{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline}
-.tl-when{font-family:var(--mono);font-size:.74rem;color:var(--green);background:rgba(63,185,80,.08);border:1px solid rgba(63,185,80,.3);border-radius:6px;padding:2px 9px;white-space:nowrap}
-.tl-role{font-weight:700;font-size:1.02rem}
-.tl-co{color:var(--muted);font-size:.92rem}
-.tl-co b{color:var(--text);font-weight:600}
-.tl-item ul{list-style:none;margin-top:10px;display:grid;gap:7px}
-.tl-item ul li{position:relative;padding-left:16px;color:var(--muted);font-size:.9rem}
-.tl-item ul li::before{content:"·";position:absolute;left:2px;color:var(--blue);font-weight:800}
-.tl-item .chips{margin-top:12px}
-.tl-item .chip{font-size:.66rem;padding:3px 9px;color:var(--dim)}
-/* contact */
-.contact-card{background:linear-gradient(160deg,rgba(41,151,255,.08),rgba(163,113,247,.08)),var(--panel);border:1px solid var(--line);border-radius:18px;padding:clamp(26px,4vw,44px);text-align:center}
-.contact-card h2{margin-bottom:10px}
-.contact-rows{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:24px}
-.contact-note{font-family:var(--mono);font-size:.78rem;color:var(--dim);margin-top:18px}
-/* footer */
-footer{border-top:1px solid var(--line);padding-block:26px;margin-top:clamp(30px,5vw,60px)}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-family:var(--mono);font-size:.74rem;color:var(--dim)}
-/* reveal animation — hidden only when JS is running (html.js) */
-html.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
-html.js .reveal.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){html.js .reveal{opacity:1;transform:none;transition:none}.cursor{animation:none}}
-/* education + languages strip */
-.edu-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin-top:18px}
-.edu-strip .card p{font-size:.9rem}
-@media(max-width:700px){.nav-links{display:none}.contact-note{overflow-wrap:anywhere;text-align:left}}
+body{margin:0;background:var(--tint);color:var(--ink);
+  font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--link)} a:focus-visible,button:focus-visible{outline:3px solid var(--trace);outline-offset:3px}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em;margin:0}
+/* hero */
+.hero{background-color:var(--paper);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:24px 24px;border-bottom:1px solid var(--line)}
+.hero .wrap{padding-top:72px;padding-bottom:0}
+.hero h1{font-size:clamp(2.6rem,7vw,4.8rem);font-weight:800;letter-spacing:-.04em}
+.lede{font-size:clamp(1.25rem,2.6vw,1.65rem);max-width:30ch;margin:18px 0 14px;font-weight:600;letter-spacing:-.015em}
+.facts{max-width:62ch;color:var(--muted);margin:0 0 26px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:8px}
+.links a{padding:10px 16px;border:1.5px solid var(--ink);border-radius:8px;color:var(--ink);text-decoration:none;font-weight:600;background:var(--card)}
+.links a.primary{background:var(--ink);color:var(--paper)}
+.links a:hover{border-color:var(--trace)}
+.ecg{display:block;width:100%;height:110px;margin-top:10px}
+.ecg path{fill:none;stroke:var(--trace);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;
+  stroke-dasharray:2600;stroke-dashoffset:0;animation:draw 3.2s ease-out 1}
+@keyframes draw{from{stroke-dashoffset:2600}to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.ecg path{animation:none}html{scroll-behavior:auto}}
+/* sections */
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+section h2{font-size:1.9rem;margin-bottom:6px}
+.sub{color:var(--muted);margin:0 0 30px;max-width:60ch}
+/* projects */
+.project{display:grid;grid-template-columns:240px 1fr;gap:12px 36px;padding:28px 0;border-top:1px solid var(--line)}
+.project:first-of-type{border-top:0}
+.project h3{font-size:1.35rem}
+.meta{color:var(--muted);font-size:.93rem;margin-top:8px}
+.project ul{margin:10px 0 14px;padding-left:20px}
+.project li{margin:6px 0}
+.pl{display:flex;flex-wrap:wrap;gap:16px;font-weight:600}
+.shots{display:flex;gap:14px;overflow-x:auto;padding:6px 0 10px;margin-top:6px}
+.shots figure{margin:0;flex:0 0 auto}
+.shots img{display:block;height:300px;width:auto;border-radius:18px;border:1px solid var(--line);background:var(--card)}
+.shots figure.missing{width:140px;height:300px;border:2px dashed var(--line);border-radius:18px;
+  display:flex;align-items:center;justify-content:center;text-align:center;padding:10px;color:var(--muted);font-size:.8rem}
+.shots figure.missing img{display:none}
+.shots figure.missing::after{content:"Add screenshot: " attr(data-file)}
+/* client work */
+.work{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+.work div{padding:18px 0;border-top:1px solid var(--line)}
+.work h3{font-size:1.08rem;margin-bottom:4px}
+.work p{margin:0;color:var(--muted);font-size:.97rem}
+/* experience and skills */
+.exp{list-style:none;margin:0;padding:0}
+.exp li{display:grid;grid-template-columns:1fr auto;gap:4px 20px;padding:10px 0;border-top:1px solid var(--line)}
+.exp span{color:var(--muted);white-space:nowrap}
+.skills{display:grid;grid-template-columns:200px 1fr;gap:10px 24px;margin:0}
+.skills dt{font-weight:700} .skills dd{margin:0;color:var(--muted)}
+footer{padding:44px 0 64px}
+footer p{margin:6px 0}
+@media (max-width:760px){
+  .project{grid-template-columns:1fr}
+  .work{grid-template-columns:1fr}
+  .skills{grid-template-columns:1fr;gap:2px}
+  .skills dd{margin-bottom:10px}
+  .exp li{grid-template-columns:1fr}
+}
 </style>
 </head>
 <body>
-
-<nav>
-  <div class="wrap nav-in">
-    <span class="logo">arpit<b>.parekh</b>()</span>
-    <div class="nav-links">
-      <a href="#projects">Projects</a>
-      <a href="#wins">Wins</a>
-      <a href="#skills">Skills</a>
-      <a href="#experience">Experience</a>
-      <a href="#contact">Contact</a>
-    </div>
-    <span class="pill"><span class="dot"></span>Available now</span>
-  </div>
-</nav>
-
-<header class="wrap hero">
-  <div>
-    <p class="kicker">// senior-ios-engineer · 10+ years · AI-focused</p>
-    <h1>Arpit B Parekh<br><span class="grad">AI-Focused Senior iOS Engineer</span></h1>
-    <p class="tagline">Technical Team Lead who has shipped <strong>15+ production apps</strong> across <strong>health, wearables, BLE and video-calling</strong> — used by thousands of people. Now building <strong>on-device AI</strong> experiences with Apple Foundation Models, RAG and multi-agent pipelines.</p>
-    <div class="meta-row">
-      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Gandhinagar, Gujarat, India</span>
-      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>arpit_goal@yahoo.co.in</span>
-      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+91 9724318232</span>
-    </div>
-    <div class="cta-row">
-      <a class="btn primary" href="https://github.com/Arpit723" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a>
-      <a class="btn" href="Arpit_Parekh_Senior_iOS_Engineer_Resume.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Résumé PDF</a>
-      <a class="btn" href="https://linkedin.com/in/arpitbparekh" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>LinkedIn</a>
-    </div>
-  </div>
-  <div class="term" aria-label="terminal intro">
-    <div class="term-bar"><i></i><i></i><i></i></div>
-    <div class="term-body" id="term"></div>
+<header class="hero">
+  <div class="wrap">
+    <h1>Arpit Parekh</h1>
+    <p class="lede">Senior iOS developer who builds health, wearable and offline-first apps.</p>
+    <p class="facts">10+ years of iOS and 15+ apps, used by thousands of people. I lead small teams, own architecture, and ship on time. Now building on-device AI with Apple Foundation Models. Based in Gandhinagar, open to Ahmedabad, Gandhinagar and remote roles, and available immediately.</p>
+    <nav class="links" aria-label="Contact links">
+      <a class="primary" href="mailto:arpit_goal@yahoo.co.in">Email me</a>
+      <a href="Arpit_Parekh_Senior_iOS_Engineer_Resume_v2.pdf">Resume (PDF)</a>
+      <a href="https://github.com/Arpit723">GitHub</a>
+      <a href="https://linkedin.com/in/arpitbparekh">LinkedIn</a>
+    </nav>
+    <svg class="ecg" viewBox="0 0 1000 110" preserveAspectRatio="none" role="img" aria-label="Heartbeat line">
+      <path d="M0,70 H90 l8,-8 l10,8 H190 l6,6 l10,-54 l10,70 l6,-22 H300 l12,-14 l14,14 H430 l6,6 l10,-54 l10,70 l6,-22 H540 l12,-14 l14,14 H670 l6,6 l10,-54 l10,70 l6,-22 H780 l12,-14 l14,14 H1000"/>
+    </svg>
   </div>
 </header>
 
 <main>
-<!-- stats -->
-<section class="wrap reveal" aria-label="career stats">
-  <div class="stats">
-    <div class="stat"><b>10+</b><span>years shipping iOS</span></div>
-    <div class="stat"><b>15+</b><span>production apps delivered</span></div>
-    <div class="stat"><b>1000s</b><span>of users on shipped apps</span></div>
-    <div class="stat"><b>2</b><span>open-source AI projects</span></div>
-    <div class="stat"><b>4</b><span>cooperating AI agents orchestrated</span></div>
-  </div>
-</section>
+<section id="work" aria-labelledby="work-h">
+  <div class="wrap">
+    <h2 id="work-h">Selected projects</h2>
+    <p class="sub">Public projects with code. Client apps are private, so they are described further down.</p>
 
-<!-- projects -->
-<section id="projects" class="wrap">
-  <p class="sec-label reveal"><em>//</em> 01 · featured-projects</p>
-  <h2 class="reveal">Two projects that show where I'm going</h2>
-  <p class="sec-sub reveal">Open-source, fully documented, and built around the questions that matter for production AI: privacy, latency, offline behaviour and graceful degradation.</p>
-  <div class="grid2">
-    <article class="card reveal">
-      <div class="card-top"><span class="mono-tag">featured-project-01 · Swift</span><span class="badge b-green">100% on-device AI</span></div>
-      <h3>AI Journal</h3>
-      <p>A local-first journaling app where the AI never leaves the phone — no cloud, no LLM API calls.</p>
-      <ul>
-        <li><strong>On-device AI tagging</strong> runs asynchronously; saving never blocks, and the app degrades gracefully on devices without Apple Intelligence.</li>
-        <li><strong>Grounded RAG Q&amp;A — "Ask your journal"</strong> — built on NLEmbedding with cosine-similarity ranking.</li>
-        <li><strong>Answers cite dated entries</strong> and the model refuses to guess when the journal has no relevant context.</li>
-      </ul>
-      <div class="chips"><span class="chip">SwiftUI</span><span class="chip">SwiftData</span><span class="chip">Apple Foundation Models</span><span class="chip">NLEmbedding</span><span class="chip">RAG</span><span class="chip">Local-first</span></div>
-      <div class="card-actions"><a class="mini-btn" href="https://github.com/Arpit723/AI_Journel_Repo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>github.com/Arpit723/AI_Journel_Repo</a></div>
+    <article class="project">
+      <div>
+        <h3>AI Journal</h3>
+        <p class="meta">SwiftUI, SwiftData, Apple Foundation Models, NaturalLanguage</p>
+      </div>
+      <div>
+        <p>A journaling app where the AI never leaves the phone. No cloud, no API calls.</p>
+        <ul>
+          <li>AI tagging runs in the background, so saving is never blocked, and the app still works on devices without Apple Intelligence.</li>
+          <li>&ldquo;Ask your journal&rdquo; answers questions with grounded RAG: sentence embeddings and cosine similarity, answers cite dated entries, and the model refuses to guess without context.</li>
+        </ul>
+        <div class="pl"><a href="https://github.com/Arpit723/AI_Journel_Repo">Source code</a><a href="https://youtu.be/VIDEO_ID">Watch the demo</a></div>
+        <div class="shots" aria-label="AI Journal screenshots">
+          <figure data-file="assets/ai-journal-1.png"><img src="assets/ai-journal-1.png" alt="AI Journal entries list" onerror="this.parentElement.classList.add('missing')"></figure>
+          <figure data-file="assets/ai-journal-2.png"><img src="assets/ai-journal-2.png" alt="AI Journal automatic tags" onerror="this.parentElement.classList.add('missing')"></figure>
+          <figure data-file="assets/ai-journal-3.png"><img src="assets/ai-journal-3.png" alt="Ask your journal with cited answers" onerror="this.parentElement.classList.add('missing')"></figure>
+        </div>
+      </div>
     </article>
-    <article class="card reveal">
-      <div class="card-top"><span class="mono-tag">featured-project-02 · Node.js</span><span class="badge b-violet">multi-agent · 4 agents</span></div>
-      <h3>Interview Prep</h3>
-      <p>A four-agent LLM pipeline that turns any job description into a personalized mock-interview loop.</p>
-      <ul>
-        <li><strong>Four cooperating agents</strong> — interviewer, evaluator, coach and memory — orchestrated end to end.</li>
-        <li>Parses any job description and adapts questions, evaluation and coaching to it.</li>
-        <li><strong>Remembers weak spots across sessions</strong>, so every loop trains on past misses (Express + SQLite).</li>
-      </ul>
-      <div class="chips"><span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">SQLite</span><span class="chip">LLM API</span><span class="chip">Multi-agent workflows</span><span class="chip">Prompt engineering</span></div>
-      <div class="card-actions"><a class="mini-btn" href="https://github.com/Arpit723/interview-agent-pipeline-repo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>github.com/Arpit723/interview-agent-pipeline-repo</a></div>
+
+    <article class="project">
+      <div>
+        <h3>Interview Prep Coach</h3>
+        <p class="meta">Node.js, Express, SQLite, GLM (Z.ai), SwiftUI client in progress</p>
+      </div>
+      <div>
+        <p>Paste a job description and get a mock interview from four cooperating AI agents.</p>
+        <ul>
+          <li>An interviewer, evaluator, coach and memory agent generate role-specific questions, score answers, give coaching tips and remember weak spots across sessions.</li>
+          <li>JSON-validated model output with retries and clear error handling. The SwiftUI client already has login and practice sessions working.</li>
+        </ul>
+        <div class="pl"><a href="https://github.com/Arpit723/interview-agent-pipeline-repo">Source code</a></div>
+        <div class="shots" aria-label="Interview Prep Coach screenshots">
+          <figure data-file="assets/interview-prep-1.png"><img src="assets/interview-prep-1.png" alt="Interview Prep questions from a job description" onerror="this.parentElement.classList.add('missing')"></figure>
+          <figure data-file="assets/interview-prep-2.png"><img src="assets/interview-prep-2.png" alt="Interview Prep answer scorecard" onerror="this.parentElement.classList.add('missing')"></figure>
+        </div>
+      </div>
     </article>
-  </div>
-</section>
-<!-- wins -->
-<section id="wins" class="wrap">
-  <p class="sec-label reveal"><em>//</em> 02 · signature-engineering-wins</p>
-  <h2 class="reveal">Problems most engineers walk past</h2>
-  <p class="sec-sub reveal">Two delivered pieces of engineering work that went beyond feature tickets.</p>
-  <div class="grid2">
-    <article class="card reveal">
-      <div class="card-top"><span class="mono-tag">hardware-meets-dsp · Core Bluetooth</span><span class="badge b-blue">audio DSP</span></div>
-      <h3>Heartbeat isolation for a BLE stethoscope</h3>
-      <ul>
-        <li><strong>Isolated heartbeats (20–120 Hz)</strong> from ambient noise using IIR audio filters on iPhone.</li>
-        <li>Time-domain band-pass filtering tuned to the physiological heart-sound range turns a consumer device + BLE stethoscope into a usable auscultation pipeline.</li>
-        <li>Shipped inside a health-tech product used by thousands of users.</li>
-      </ul>
-      <div class="chips"><span class="chip">Core Bluetooth</span><span class="chip">IIR filters</span><span class="chip">Audio pipeline</span><span class="chip">Health tech</span></div>
-    </article>
-    <article class="card reveal">
-      <div class="card-top"><span class="mono-tag">custom-ui · UIKit</span><span class="badge b-blue">custom rendering</span></div>
-      <h3>Multi-person video call UI, built from scratch</h3>
-      <ul>
-        <li><strong>Customizable 1–3+ attendee call UI</strong> with fully custom collection layouts and control placement.</li>
-        <li>Went beyond stock native components — layout engine adapts as attendees join and leave.</li>
-        <li>Pairs with real-time transport work: Twilio Video, Flashphoner SDK and native CallKit flows.</li>
-      </ul>
-      <div class="chips"><span class="chip">Custom collection layouts</span><span class="chip">Twilio Video</span><span class="chip">Flashphoner SDK</span><span class="chip">CallKit</span></div>
+
+    <article class="project">
+      <div>
+        <h3>AmazonMini</h3>
+        <p class="meta">SwiftUI, MVVM, async/await</p>
+      </div>
+      <div>
+        <p>A shopping app with product listing, detail, cart and order history, built with MVVM and Swift Concurrency.</p>
+        <ul><li>Paginated listing and search, using a public demo API.</li></ul>
+        <div class="pl"><a href="https://github.com/Arpit723/AmazonMiniSwiftUI_Repo">Source code</a></div>
+      </div>
     </article>
   </div>
 </section>
 
-<!-- architect -->
-<section id="architect" class="wrap">
-  <p class="sec-label reveal"><em>//</em> 03 · how-i-architect</p>
-  <h2 class="reveal">Principles I ship by</h2>
-  <p class="sec-sub reveal">Not slogans — every principle below maps to a feature I have actually delivered.</p>
-  <div class="skill-grid">
-    <div class="skill-group card reveal" style="padding:20px">
-      <h4>on-device-first</h4>
-      <p style="font-size:.9rem">AI that runs locally is private by default, free of API cost and latency, and keeps working offline. AI Journal runs 100% on-device — no cloud, no LLM API calls.</p>
-    </div>
-    <div class="skill-group card reveal" style="padding:20px">
-      <h4>offline-first, sync-when-online</h4>
-      <p style="font-size:.9rem">Health data must never be lost. Offline Core Data storage (1,000+ records, AABO Ring) and a Realm request queue that auto-syncs ECG reports when connectivity returns (Wellnest 12L).</p>
-    </div>
-    <div class="skill-group card reveal" style="padding:20px">
-      <h4>thread-safe persistence</h4>
-      <p style="font-size:.9rem">Thread-safe Core Data engineered for 1,000+ contacts (Phonebox), Swift Concurrency (async/await) and Combine across modern codebases — data races are architecture bugs, not runtime surprises.</p>
-    </div>
-    <div class="skill-group card reveal" style="padding:20px">
-      <h4>native-feel on hard integrations</h4>
-      <p style="font-size:.9rem">Third-party transports wrapped in first-party UX: Flashphoner A/V behind native CallKit answer / decline / mute / background handling; BLE peripherals through Core Bluetooth with deep linking.</p>
+<section id="client" aria-labelledby="client-h">
+  <div class="wrap">
+    <h2 id="client-h">Client work I can walk you through</h2>
+    <p class="sub">Private under client agreements, so I describe what I owned instead of showing screens.</p>
+    <div class="work">
+      <div><h3>Wellnest 12L, 12-lead ECG app</h3><p>Led iOS for an app used by thousands. Built offline recording on Realm with a request queue that syncs reports once the user is online, cleaned up stale doctor reminders with silent push, and set up Xcode Cloud CI/CD.</p></div>
+      <div><h3>Black Bird Smart Wrist Band</h3><p>Lead iOS developer. Built the BLE SOS-button feature, working with Android, web and IoT developers.</p></div>
+      <div><h3>Phonebox, address-book app</h3><p>Set the product direction and architecture. Built contact sync, secure in-app sharing, and thread-safe Core Data storage for 1,000+ contacts.</p></div>
+      <div><h3>Telemedicine and video calling</h3><p>Built doctor-patient video calls with Twilio for FerMD and Dr Now, a multi-person call UI for 1 to 3+ attendees, and CallKit calling on the Flashphoner SDK.</p></div>
+      <div><h3>Church Pharmacy</h3><p>Medicine-delivery app used by thousands, built in a 3-member cross-platform team. Supported Stripe payments on a sister app.</p></div>
+      <div><h3>BLE stethoscope audio</h3><p>Isolated heartbeats in the 20 to 120 Hz range with IIR filters, using iPhone hardware.</p></div>
     </div>
   </div>
 </section>
 
-<!-- skills -->
-<section id="skills" class="wrap">
-  <p class="sec-label reveal"><em>//</em> 04 · core-skills</p>
-  <h2 class="reveal">What I work with daily</h2>
-  <p class="sec-sub reveal">Native iOS at the core, AI and cross-platform around it.</p>
-  <div class="skill-grid">
-    <div class="skill-group reveal"><h4>iOS &amp; languages</h4><div class="chips" style="margin-top:0"><span class="chip">Swift</span><span class="chip">Objective-C</span><span class="chip">SwiftUI</span><span class="chip">UIKit</span><span class="chip">Swift Concurrency (async/await)</span><span class="chip">Combine</span></div></div>
-    <div class="skill-group reveal"><h4>cross-platform</h4><div class="chips" style="margin-top:0"><span class="chip">Flutter (Dart)</span><span class="chip">Kotlin Multiplatform (KMP)</span><span class="chip">Jetpack Compose</span></div></div>
-    <div class="skill-group reveal"><h4>AI / ML</h4><div class="chips" style="margin-top:0"><span class="chip">Apple Foundation Models</span><span class="chip">RAG</span><span class="chip">Multi-agent workflows</span><span class="chip">LLM API integration</span><span class="chip">Prompt engineering</span></div></div>
-    <div class="skill-group reveal"><h4>architecture</h4><div class="chips" style="margin-top:0"><span class="chip">MVVM</span><span class="chip">MVI</span><span class="chip">TDD</span></div></div>
-    <div class="skill-group reveal"><h4>data &amp; persistence</h4><div class="chips" style="margin-top:0"><span class="chip">Core Data</span><span class="chip">SwiftData</span><span class="chip">Realm</span><span class="chip">SQLite</span><span class="chip">RESTful APIs</span><span class="chip">Alamofire</span><span class="chip">Ktor</span></div></div>
-    <div class="skill-group reveal"><h4>connectivity</h4><div class="chips" style="margin-top:0"><span class="chip">Core Bluetooth (BLE/IoT)</span><span class="chip">CallKit</span><span class="chip">Twilio Video</span><span class="chip">Flashphoner SDK</span><span class="chip">Socket.IO</span><span class="chip">Deep Linking</span></div></div>
-    <div class="skill-group reveal"><h4>tools &amp; CI/CD</h4><div class="chips" style="margin-top:0"><span class="chip">Xcode</span><span class="chip">Git</span><span class="chip">CocoaPods</span><span class="chip">SPM</span><span class="chip">Xcode Cloud</span><span class="chip">GitHub Actions</span><span class="chip">SwiftLint</span><span class="chip">Gradle</span></div></div>
-    <div class="skill-group reveal"><h4>AI-assisted engineering</h4><div class="chips" style="margin-top:0"><span class="chip">Claude Code</span><span class="chip">Cursor</span><span class="chip">Kilo Code</span></div></div>
+<section id="experience" aria-labelledby="exp-h">
+  <div class="wrap">
+    <h2 id="exp-h">Experience</h2>
+    <ul class="exp" style="margin-top:24px">
+      <li><div><strong>Senior iOS Developer (Contract)</strong>, Illuminati Magic</div><span>Mar 2026 to Jun 2026</span></li>
+      <li><div><strong>Senior iOS Developer</strong>, SpaceStem</div><span>Jun 2025 to Jan 2026</span></li>
+      <li><div><strong>Senior iOS Developer (Contract)</strong>, SNDK Corp.</div><span>Jan 2025 to Apr 2025</span></li>
+      <li><div><strong>Senior iOS Developer (Contract)</strong>, YoungBrainz Infotech</div><span>Jul 2024 to Oct 2024</span></li>
+      <li><div><strong>Senior iOS Developer</strong>, Wellnest Tech</div><span>Jan 2023 to Apr 2024</span></li>
+      <li><div><strong>Senior iOS Developer</strong>, Excellent WebWorld</div><span>Sep 2019 to Dec 2022</span></li>
+      <li><div><strong>Senior iOS Developer</strong>, Appkoncept</div><span>Aug 2016 to Aug 2019</span></li>
+      <li><div><strong>iOS Developer</strong>, TaxSmart Technologies</div><span>Jun 2011 to May 2012</span></li>
+    </ul>
   </div>
 </section>
 
-<!-- experience -->
-<section id="experience" class="wrap">
-  <p class="sec-label reveal"><em>//</em> 05 · work-experience</p>
-  <h2 class="reveal">10+ years, one direction: ship iOS that works</h2>
-  <p class="sec-sub reveal">From teaching CS to leading iOS teams — every role below shipped real products.</p>
-  <div class="timeline">
-    <div class="tl-item reveal">
-      <div class="tl-head"><span class="tl-when">Mar 2026 – Jun 2026</span><span class="tl-role">Senior iOS Developer (Contract)</span><span class="tl-co">· <b>Illuminati Magic</b>, Ahmedabad</span></div>
-      <ul>
-        <li>R&amp;D on image processing and QR/barcode decoding to detect missing and duplicate playing cards, accelerated with Claude AI.</li>
-        <li>Built and maintained the Deck Management module of UnifiOS (used by hundreds of magicians) on Core Data.</li>
-      </ul>
-      <div class="chips"><span class="chip">Xcode</span><span class="chip">SourceTree</span><span class="chip">Claude Code</span><span class="chip">Cursor</span></div>
-    </div>
-    <div class="tl-item reveal">
-      <div class="tl-head"><span class="tl-when">Jun 2025 – Jan 2026</span><span class="tl-role">Senior iOS Developer</span><span class="tl-co">· <b>SpaceStem Pvt. Ltd.</b>, Ahmedabad</span></div>
-      <ul>
-        <li>Delivered native iOS features across three apps in a 3-member cross-platform team: Church Pharmacy (medicine delivery, thousands of users), WF Education and DigitRx.</li>
-        <li>Supported the Stripe payment integration for WF Education — Stripe dashboard and backend portal.</li>
-      </ul>
-      <div class="chips"><span class="chip">Xcode</span><span class="chip">Android Studio</span><span class="chip">Swagger</span><span class="chip">SourceTree</span><span class="chip">Cursor</span></div>
-    </div>
-    <div class="tl-item reveal">
-      <div class="tl-head"><span class="tl-when">Jan 2025 – Apr 2025</span><span class="tl-role">Senior iOS Developer (Contract)</span><span class="tl-co">· <b>SNDK Corp.</b>, Ahmedabad</span></div>
-      <ul>
-        <li>Built rapid proofs of concept for real-time audio/video calling on iOS.</li>
-        <li>A/V calling on the Flashphoner SDK with a native CallKit experience: answer, decline, mute and background support.</li>
-      </ul>
-      <div class="chips"><span class="chip">GitHub Desktop</span><span class="chip">Postman</span></div>
-    </div>
-    <div class="tl-item reveal">
-      <div class="tl-head"><span class="tl-when">Jul 2024 – Oct 2024</span><span class="tl-role">Senior iOS Developer (Contract)</span><span class="tl-co">· <b>YoungBrainz Infotech Pvt. Ltd.</b>, Ahmedabad</span></div>
-      <ul>
-        <li>Built and maintained the iOS app for AABO Ring, a health wearable serving 100+ customers, in a 3-member team.</li>
-        <li>Offline Core Data storage (1,000+ records) with a synced graph UI for the ring's health data.</li>
-      </ul>
-      <div class="chips"><span class="chip">GitLab</span><span class="chip">Figma</span><span class="chip">Postman</span><span class="chip">TestFlight</span></div>
-    </div>
-    <div class="tl-item reveal">
-      <div class="tl-head"><span class="tl-when">Jan 2023 – Apr 2024</span><span class="tl-role">Senior iOS Developer</span><span class="tl-co">· <b>Wellnest Tech</b>, Ahmedabad</span></div>
-      <ul>
-        <li>Led iOS development of Wellnest 12L, a 12-lead BLE ECG app used by thousands of users; owned architecture, reviewed code and mentored developers in a 3-member team.</li>
-        <li>Offline ECG recording on Realm with a request queue that auto-syncs reports when the user is back online.</li>
-        <li>Cut notification clutter with a silent-push cleanup cycle for stale doctor reminders; set up CI/CD with Xcode Cloud.</li>
-      </ul>
-      <div class="chips"><span class="chip">Swagger</span><span class="chip">Xcode Cloud</span><span class="chip">nRF Connect</span><span class="chip">Adobe XD</span><span class="chip">Scrum</span></div>
-    </div>
-    <div class="tl-item reveal">
-      <div class="tl-head"><span class="tl-when">Sep 2019 – Dec 2022</span><span class="tl-role">Senior iOS Developer</span><span class="tl-co">· <b>Excellent WebWorld</b>, Ahmedabad</span></div>
-      <ul>
-        <li>Delivered 10+ client apps across taxi, healthcare and food-delivery domains on tight deadlines.</li>
-        <li>Lead iOS developer on Black Bird Smart Wrist Band and FerMD Telemedicine; owned iOS architecture and built the BLE SOS-button feature.</li>
-        <li>Client-facing technical lead for NetMe (Germany) and Dr Now (US); built a doctor–patient appointment app with Twilio Video calling; mentored developers.</li>
-      </ul>
-      <div class="chips"><span class="chip">Trello</span><span class="chip">Zoho</span><span class="chip">SourceTree</span><span class="chip">nRF Toolbox</span></div>
-    </div>
-    <div class="tl-item reveal">
-      <div class="tl-head"><span class="tl-when">Aug 2016 – Aug 2019</span><span class="tl-role">Senior iOS Developer</span><span class="tl-co">· <b>Appkoncept</b>, Bharuch</span></div>
-      <ul>
-        <li>Set product direction for Phonebox, a native address-book replacement; owned architecture decisions and reviewed code.</li>
-        <li>Built contact syncing and secure in-app sharing; engineered thread-safe Core Data storage for 1,000+ contacts.</li>
-        <li>Mentored fellow developers through ongoing technical guidance.</li>
-      </ul>
-      <div class="chips"><span class="chip">Asana</span><span class="chip">Bitbucket</span><span class="chip">SourceTree</span><span class="chip">Sketch</span></div>
-    </div>
-    <div class="tl-item reveal">
-      <div class="tl-head"><span class="tl-when">Jun 2011 – May 2012</span><span class="tl-role">iOS Developer</span><span class="tl-co">· <b>TaxSmart Technologies</b>, Vadodara</span></div>
-      <ul><li>Built 5+ apps using UIKit and SQLite, including a custom drag-and-drop grid view.</li></ul>
-    </div>
-    <div class="tl-item reveal">
-      <div class="tl-head"><span class="tl-when">Jun 2010 – May 2011</span><span class="tl-role">Lecturer</span><span class="tl-co">· <b>Babaria Institute</b>, Vadodara</span></div>
-    </div>
-  </div>
-  <div class="edu-strip">
-    <div class="card reveal"><h4 style="font-family:var(--mono);font-size:.76rem;color:var(--violet);letter-spacing:.05em;margin-bottom:8px">education</h4><p><strong>B.Tech. in Computer Science and Engineering</strong><br>Charotar Institute of Technology, Gujarat University, Changa, India · 2006–2010</p></div>
-    <div class="card reveal"><h4 style="font-family:var(--mono);font-size:.76rem;color:var(--violet);letter-spacing:.05em;margin-bottom:8px">languages</h4><p>English · Hindi · Gujarati</p></div>
-  </div>
-</section>
-
-<!-- contact -->
-<section id="contact" class="wrap">
-  <div class="contact-card reveal">
-    <p class="sec-label" style="margin-bottom:8px"><em>//</em> 06 · contact</p>
-    <h2>Immediately available for senior iOS roles</h2>
-    <p class="sec-sub" style="margin-inline:auto;margin-bottom:0">Senior iOS Developer · iOS Tech Lead · AI-focused mobile engineering. Open to Ahmedabad, Gandhinagar or remote — anywhere the problems are interesting.</p>
-    <div class="contact-rows">
-      <a class="btn primary" href="mailto:arpit_goal@yahoo.co.in"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>Email me</a>
-      <a class="btn" href="tel:+919724318232"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+91 9724318232</a>
-      <a class="btn" href="https://linkedin.com/in/arpitbparekh" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>LinkedIn</a>
-      <a class="btn" href="https://github.com/Arpit723" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a>
-    </div>
-    <p class="contact-note">$ open-to-work --role="Senior iOS / Tech Lead" --location="Ahmedabad | Gandhinagar | Remote"</p>
+<section id="skills" aria-labelledby="skills-h">
+  <div class="wrap">
+    <h2 id="skills-h" style="margin-bottom:24px">Skills</h2>
+    <dl class="skills">
+      <dt>iOS</dt><dd>Swift, Objective-C, SwiftUI, UIKit, Swift Concurrency (async/await), Combine</dd>
+      <dt>Cross-platform</dt><dd>Kotlin Multiplatform, Kotlin, Jetpack Compose, Flutter (Dart)</dd>
+      <dt>AI</dt><dd>Apple Foundation Models, RAG, multi-agent workflows, LLM API integration, prompt engineering</dd>
+      <dt>Architecture</dt><dd>MVVM, TDD</dd>
+      <dt>Data</dt><dd>Core Data, SwiftData, Realm, SQLite, REST APIs, Alamofire</dd>
+      <dt>Connectivity</dt><dd>Core Bluetooth (BLE/IoT), CallKit, Twilio Video, Socket.IO</dd>
+      <dt>Tools</dt><dd>Xcode, Git, SPM, CocoaPods, Xcode Cloud, GitHub Actions</dd>
+    </dl>
   </div>
 </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <span>© <span id="yr">2026</span> Arpit B Parekh</span>
-    <span>vanilla HTML/CSS/JS · no frameworks · no build step</span>
+    <h2>Let&rsquo;s talk</h2>
+    <p>Looking for a Senior iOS or Tech Lead role. Available immediately.</p>
+    <p><a href="mailto:arpit_goal@yahoo.co.in">arpit_goal@yahoo.co.in</a> &nbsp;|&nbsp; <a href="https://linkedin.com/in/arpitbparekh">LinkedIn</a> &nbsp;|&nbsp; <a href="https://github.com/Arpit723">GitHub</a></p>
   </div>
 </footer>
-
 <script>
-(function(){
-  "use strict";
-  /* mark JS availability — reveal styles only hide content when this runs */
-  document.documentElement.classList.add('js');
-  /* footer year */
-  document.getElementById('yr').textContent = new Date().getFullYear();
-
-  /* terminal typing */
-  var lines = [
-    {c:'$ whoami', o:'AI-Focused Senior iOS Engineer · Technical Team Lead'},
-    {c:'$ ship --summary', o:'15+ production apps · health · wearables · BLE · video-calling'},
-    {c:'$ focus --now', o:'on-device AI · SwiftUI · Swift Concurrency · Core Bluetooth · KMP'},
-    {c:'$ open-to-work', o:'immediately available · Ahmedabad / Gandhinagar / Remote'}
-  ];
-  var term = document.getElementById('term');
-  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    term.innerHTML = lines.map(function(l){
-      return '<div class="ln"><span class="t-cmd">' + l.c + '</span></div><div class="ln"><span class="t-out">' + l.o + '</span></div>';
-    }).join('') + '<div class="ln"><span class="t-cmd">$ </span><span class="cursor"></span></div>';
-    return;
-  }
-  var li = 0, ci = 0, out = 0, html = '';
-  function step(){
-    if (li >= lines.length) {
-      html += '<div class="ln"><span class="t-cmd">$ </span><span class="cursor"></span></div>';
-      term.innerHTML = html;
-      return;
-    }
-    var l = lines[li];
-    if (ci <= l.c.length) {
-      term.innerHTML = html + '<div class="ln"><span class="t-cmd">' + l.c.slice(0, ci) + '</span></div>';
-      ci++;
-      setTimeout(step, 34);
-    } else if (out <= l.o.length) {
-      term.innerHTML = html + '<div class="ln"><span class="t-cmd">' + l.c + '</span></div>' +
-        '<div class="ln"><span class="t-out">' + l.o.slice(0, out) + '</span></div>';
-      out++;
-      setTimeout(step, 16);
-    } else {
-      html += '<div class="ln"><span class="t-cmd">' + l.c + '</span></div><div class="ln"><span class="t-out">' + l.o + '</span></div>';
-      li++; ci = 0; out = 0;
-      setTimeout(step, 260);
-    }
-  }
-  setTimeout(step, 400);
-
-  /* scroll reveal */
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-      });
-    }, {threshold: .12, rootMargin: '0px 0px -40px 0px'});
-    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
-  } else {
-    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
-  }
-})();
+  // Hide the demo link until a real video URL replaces VIDEO_ID
+  document.querySelectorAll('a[href*="VIDEO_ID"]').forEach(function(a){a.remove();});
 </script>
 </body>
 </html>
