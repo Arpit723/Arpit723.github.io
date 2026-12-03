@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arpit Parekh | Senior iOS Developer: BLE, Offline-First and On-Device AI</title>
+<meta name="description" content="Senior iOS developer with 10+ years of experience. Health and wearable apps, offline-first data, BLE, and on-device AI with Apple Foundation Models. Based in Gandhinagar, India.">
+<meta property="og:title" content="Arpit Parekh | Senior iOS Developer">
+<meta property="og:description" content="Health, wearable and offline-first iOS apps, now building on-device AI.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Arpit B Parekh","jobTitle":"Senior iOS Developer","email":"mailto:arpit_goal@yahoo.co.in","url":"https://github.com/Arpit723","sameAs":["https://github.com/Arpit723","https://linkedin.com/in/arpitbparekh"],"address":{"@type":"PostalAddress","addressLocality":"Gandhinagar","addressRegion":"Gujarat","addressCountry":"IN"},"knowsAbout":["Swift","SwiftUI","Core Bluetooth","Core Data","Kotlin Multiplatform","Apple Foundation Models"]}
+</script>
+<style>
+:root{
+  --paper:#fff7f7; --grid:#f4d9da; --ink:#1b1f2a; --muted:#5b6475; --line:#e3e6ee;
+  --trace:#d3313b; --link:#1f5fbf; --tint:#f3f5f9; --card:#ffffff;
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#171a22; --grid:#262b36; --ink:#eef0f5; --muted:#a3abbb; --line:#2c3240;
+        --trace:#ff6b73; --link:#8db4ff; --tint:#12151c; --card:#1c202a;}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--tint);color:var(--ink);
+  font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--link)} a:focus-visible,button:focus-visible{outline:3px solid var(--trace);outline-offset:3px}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em;margin:0}
+/* hero */
+.hero{background-color:var(--paper);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:24px 24px;border-bottom:1px solid var(--line)}
+.hero .wrap{padding-top:72px;padding-bottom:0}
+.hero h1{font-size:clamp(2.6rem,7vw,4.8rem);font-weight:800;letter-spacing:-.04em}
+.lede{font-size:clamp(1.25rem,2.6vw,1.65rem);max-width:30ch;margin:18px 0 14px;font-weight:600;letter-spacing:-.015em}
+.facts{max-width:62ch;color:var(--muted);margin:0 0 26px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:8px}
+.links a{padding:10px 16px;border:1.5px solid var(--ink);border-radius:8px;color:var(--ink);text-decoration:none;font-weight:600;background:var(--card)}
+.links a.primary{background:var(--ink);color:var(--paper)}
+.links a:hover{border-color:var(--trace)}
+.ecg{display:block;width:100%;height:110px;margin-top:10px}
+.ecg path{fill:none;stroke:var(--trace);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;
+  stroke-dasharray:2600;stroke-dashoffset:0;animation:draw 3.2s ease-out 1}
+@keyframes draw{from{stroke-dashoffset:2600}to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.ecg path{animation:none}html{scroll-behavior:auto}}
+/* sections */
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+section h2{font-size:1.9rem;margin-bottom:6px}
+.sub{color:var(--muted);margin:0 0 30px;max-width:60ch}
+/* projects */
+.project{display:grid;grid-template-columns:240px 1fr;gap:12px 36px;padding:28px 0;border-top:1px solid var(--line)}
+.project:first-of-type{border-top:0}
+.project h3{font-size:1.35rem}
+.meta{color:var(--muted);font-size:.93rem;margin-top:8px}
+.project ul{margin:10px 0 14px;padding-left:20px}
+.project li{margin:6px 0}
+.pl{display:flex;flex-wrap:wrap;gap:16px;font-weight:600}
+.shots{display:flex;gap:14px;overflow-x:auto;padding:6px 0 10px;margin-top:6px}
+.shots figure{margin:0;flex:0 0 auto}
+.shots img{display:block;height:300px;width:auto;border-radius:18px;border:1px solid var(--line);background:var(--card)}
+.shots figure.missing{width:140px;height:300px;border:2px dashed var(--line);border-radius:18px;
+  display:flex;align-items:center;justify-content:center;text-align:center;padding:10px;color:var(--muted);font-size:.8rem}
+.shots figure.missing img{display:none}
+.shots figure.missing::after{content:"Add screenshot: " attr(data-file)}
+/* client work */
+.work{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+.work div{padding:18px 0;border-top:1px solid var(--line)}
+.work h3{font-size:1.08rem;margin-bottom:4px}
+.work p{margin:0;color:var(--muted);font-size:.97rem}
+/* experience and skills */
+.exp{list-style:none;margin:0;padding:0}
+.exp li{display:grid;grid-template-columns:1fr auto;gap:4px 20px;padding:10px 0;border-top:1px solid var(--line)}
+.exp span{color:var(--muted);white-space:nowrap}
+.skills{display:grid;grid-template-columns:200px 1fr;gap:10px 24px;margin:0}
+.skills dt{font-weight:700} .skills dd{margin:0;color:var(--muted)}
+footer{padding:44px 0 64px}
+footer p{margin:6px 0}
+@media (max-width:760px){
+  .project{grid-template-columns:1fr}
+  .work{grid-template-columns:1fr}
+  .skills{grid-template-columns:1fr;gap:2px}
+  .skills dd{margin-bottom:10px}
+  .exp li{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <h1>Arpit Parekh</h1>
+    <p class="lede">Senior iOS developer who builds health, wearable and offline-first apps.</p>
+    <p class="facts">10+ years of iOS and 15+ apps, used by thousands of people. I lead small teams, own architecture, and ship on time. Now building on-device AI with Apple Foundation Models. Based in Gandhinagar, open to Ahmedabad, Gandhinagar and remote roles, and available immediately.</p>
+    <nav class="links" aria-label="Contact links">
+      <a class="primary" href="mailto:arpit_goal@yahoo.co.in">Email me</a>
+      <a href="Arpit_Parekh_Senior_iOS_Engineer_Resume_v2.pdf">Resume (PDF)</a>
+      <a href="https://github.com/Arpit723">GitHub</a>
+      <a href="https://linkedin.com/in/arpitbparekh">LinkedIn</a>
+    </nav>
+    <svg class="ecg" viewBox="0 0 1000 110" preserveAspectRatio="none" role="img" aria-label="Heartbeat line">
+      <path d="M0,70 H90 l8,-8 l10,8 H190 l6,6 l10,-54 l10,70 l6,-22 H300 l12,-14 l14,14 H430 l6,6 l10,-54 l10,70 l6,-22 H540 l12,-14 l14,14 H670 l6,6 l10,-54 l10,70 l6,-22 H780 l12,-14 l14,14 H1000"/>
+    </svg>
+  </div>
+</header>
+
+<main>
+<section id="work" aria-labelledby="work-h">
+  <div class="wrap">
+    <h2 id="work-h">Selected projects</h2>
+    <p class="sub">Public projects with code. Client apps are private, so they are described further down.</p>
+
+    <article class="project">
+      <div>
+        <h3>AI Journal</h3>
+        <p class="meta">SwiftUI, SwiftData, Apple Foundation Models, NaturalLanguage</p>
+      </div>
+      <div>
+        <p>A journaling app where the AI never leaves the phone. No cloud, no API calls.</p>
+        <ul>
+          <li>AI tagging runs in the background, so saving is never blocked, and the app still works on devices without Apple Intelligence.</li>
+          <li>&ldquo;Ask your journal&rdquo; answers questions with grounded RAG: sentence embeddings and cosine similarity, answers cite dated entries, and the model refuses to guess without context.</li>
+        </ul>
+        <div class="pl"><a href="https://github.com/Arpit723/AI_Journel_Repo">Source code</a><a href="https://youtu.be/VIDEO_ID">Watch the demo</a></div>
+        <div class="shots" aria-label="AI Journal screenshots">
+          <figure data-file="assets/ai-journal-1.png"><img src="assets/ai-journal-1.png" alt="AI Journal entries list" onerror="this.parentElement.classList.add('missing')"></figure>
+          <figure data-file="assets/ai-journal-2.png"><img src="assets/ai-journal-2.png" alt="AI Journal automatic tags" onerror="this.parentElement.classList.add('missing')"></figure>
+          <figure data-file="assets/ai-journal-3.png"><img src="assets/ai-journal-3.png" alt="Ask your journal with cited answers" onerror="this.parentElement.classList.add('missing')"></figure>
+        </div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div>
+        <h3>Interview Prep Coach</h3>
+        <p class="meta">Node.js, Express, SQLite, GLM (Z.ai), SwiftUI client in progress</p>
+      </div>
+      <div>
+        <p>Paste a job description and get a mock interview from four cooperating AI agents.</p>
+        <ul>
+          <li>An interviewer, evaluator, coach and memory agent generate role-specific questions, score answers, give coaching tips and remember weak spots across sessions.</li>
+          <li>JSON-validated model output with retries and clear error handling. The SwiftUI client already has login and practice sessions working.</li>
+        </ul>
+        <div class="pl"><a href="https://github.com/Arpit723/interview-agent-pipeline-repo">Source code</a></div>
+        <div class="shots" aria-label="Interview Prep Coach screenshots">
+          <figure data-file="assets/interview-prep-1.png"><img src="assets/interview-prep-1.png" alt="Interview Prep questions from a job description" onerror="this.parentElement.classList.add('missing')"></figure>
+          <figure data-file="assets/interview-prep-2.png"><img src="assets/interview-prep-2.png" alt="Interview Prep answer scorecard" onerror="this.parentElement.classList.add('missing')"></figure>
+        </div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div>
+        <h3>AaboRing</h3>
+        <p class="meta">iOS, Core Data, BLE wearable. On the App Store</p>
+      </div>
+      <div>
+        <p>Companion app for a health-tracking ring used by 100+ customers in India.</p>
+        <ul>
+          <li>Built offline storage for 1,000+ health records and the graph UI that stays in sync with the ring&rsquo;s data.</li>
+          <li>Worked in a 3-member iOS team.</li>
+        </ul>
+        <div class="pl"><a href="https://apps.apple.com/in/app/aaboring/id6450259506">View on the App Store</a></div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div>
+        <h3>AmazonMini</h3>
+        <p class="meta">SwiftUI, MVVM, async/await</p>
+      </div>
+      <div>
+        <p>A shopping app with product listing, detail, cart and order history, built with MVVM and Swift Concurrency.</p>
+        <ul><li>Paginated listing and search, using a public demo API.</li></ul>
+        <div class="pl"><a href="https://github.com/Arpit723/AmazonMiniSwiftUI_Repo">Source code</a></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="client" aria-labelledby="client-h">
+  <div class="wrap">
+    <h2 id="client-h">Client work I can walk you through</h2>
+    <p class="sub">Private under client agreements, so I describe what I owned instead of showing screens.</p>
+    <div class="work">
+      <div><h3>Wellnest 12L, 12-lead ECG app</h3><p>Led iOS for an app used by thousands. Built offline recording on Realm with a request queue that syncs reports once the user is online, cleaned up stale doctor reminders with silent push, and set up Xcode Cloud CI/CD.</p></div>
+      <div><h3>Black Bird Smart Wrist Band</h3><p>Lead iOS developer. Built the BLE SOS-button feature, working with Android, web and IoT developers.</p></div>
+      <div><h3>Phonebox, address-book app</h3><p>Set the product direction and architecture. Built contact sync, secure in-app sharing, and thread-safe Core Data storage for 1,000+ contacts.</p></div>
+      <div><h3>Telemedicine and video calling</h3><p>Built doctor-patient video calls with Twilio for FerMD and Dr Now, a multi-person call UI for 1 to 3+ attendees, and CallKit calling on the Flashphoner SDK.</p></div>
+      <div><h3>Church Pharmacy</h3><p>Medicine-delivery app used by thousands, built in a 3-member cross-platform team. Supported Stripe payments on a sister app.</p></div>
+      <div><h3>BLE stethoscope audio</h3><p>Isolated heartbeats in the 20 to 120 Hz range with IIR filters, using iPhone hardware.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" aria-labelledby="exp-h">
+  <div class="wrap">
+    <h2 id="exp-h">Experience</h2>
+    <ul class="exp" style="margin-top:24px">
+      <li><div><strong>Senior iOS Developer (Contract)</strong>, Illuminati Magic</div><span>Mar 2026 to Jun 2026</span></li>
+      <li><div><strong>Senior iOS Developer</strong>, SpaceStem</div><span>Jun 2025 to Jan 2026</span></li>
+      <li><div><strong>Senior iOS Developer (Contract)</strong>, SNDK Corp.</div><span>Jan 2025 to Apr 2025</span></li>
+      <li><div><strong>Senior iOS Developer (Contract)</strong>, YoungBrainz Infotech</div><span>Jul 2024 to Oct 2024</span></li>
+      <li><div><strong>Senior iOS Developer</strong>, Wellnest Tech</div><span>Jan 2023 to Apr 2024</span></li>
+      <li><div><strong>Senior iOS Developer</strong>, Excellent WebWorld</div><span>Sep 2019 to Dec 2022</span></li>
+      <li><div><strong>Senior iOS Developer</strong>, Appkoncept</div><span>Aug 2016 to Aug 2019</span></li>
+      <li><div><strong>iOS Developer</strong>, TaxSmart Technologies</div><span>Jun 2011 to May 2012</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="skills" aria-labelledby="skills-h">
+  <div class="wrap">
+    <h2 id="skills-h" style="margin-bottom:24px">Skills</h2>
+    <dl class="skills">
+      <dt>iOS</dt><dd>Swift, Objective-C, SwiftUI, UIKit, Swift Concurrency (async/await), Combine</dd>
+      <dt>Cross-platform</dt><dd>Kotlin Multiplatform, Kotlin, Jetpack Compose, Flutter (Dart)</dd>
+      <dt>AI</dt><dd>Apple Foundation Models, RAG, multi-agent workflows, LLM API integration, prompt engineering</dd>
+      <dt>Architecture</dt><dd>MVVM, TDD</dd>
+      <dt>Data</dt><dd>Core Data, SwiftData, Realm, SQLite, REST APIs, Alamofire</dd>
+      <dt>Connectivity</dt><dd>Core Bluetooth (BLE/IoT), CallKit, Twilio Video, Socket.IO</dd>
+      <dt>Tools</dt><dd>Xcode, Git, SPM, CocoaPods, Xcode Cloud, GitHub Actions</dd>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <h2>Let&rsquo;s talk</h2>
+    <p>Looking for a Senior iOS or Tech Lead role. Available immediately.</p>
+    <p><a href="mailto:arpit_goal@yahoo.co.in">arpit_goal@yahoo.co.in</a> &nbsp;|&nbsp; <a href="https://linkedin.com/in/arpitbparekh">LinkedIn</a> &nbsp;|&nbsp; <a href="https://github.com/Arpit723">GitHub</a></p>
+  </div>
+</footer>
+<script>
+  // Hide the demo link until a real video URL replaces VIDEO_ID
+  document.querySelectorAll('a[href*="VIDEO_ID"]').forEach(function(a){a.remove();});
+</script>
+</body>
+</html>
